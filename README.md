@@ -5,11 +5,11 @@
 <div align="center">
   
   <p>
-    <a href="https://www.linkedin.com/in/ruan-gouveia">
+    <a href="https://www.linkedin.com/in/ruan-gouveia-3531002b3?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=android_app">
       <img src="https://img.shields.io/badge/-LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn">
     </a>
     &nbsp;&nbsp;
-    <a href="mailto:ruangouveia78@gmail.com">
+    <a href="https://mail.google.com/mail/?view=cm&fs=1&to=ruangouveia78@gmail.com" target="_blank">
       <img src="https://img.shields.io/badge/-Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail">
     </a>
   </p>

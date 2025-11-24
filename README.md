@@ -42,16 +42,16 @@ Possuo conhecimento em **Java, JavaScript, Python, HTML, CSS e PostgreSQL**. Est
 
 <div align="center">
   <a href="https://github.com/ruan-gouveia">
-    <img align="center" height="165em" src="https://github-readme-stats.vercel.app/api?username=ruan-gouveia&show_icons=true&theme=dracula&include_all_commits=true&count_private=true" alt="Ruan's GitHub Stats" />
+    <img align="center" height="165em" src="https://github-readme-stats.vercel.app/api?username=ruan-gouveia&show_icons=true&theme=dracula&include_all_commits=true&count_private=true&cache_seconds=3600" alt="Ruan's GitHub Stats" />
     &nbsp;
-    <img align="center" height="165em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ruan-gouveia&layout=compact&theme=dracula&langs_count=8" alt="Ruan's Top Languages" />
+    <img align="center" height="165em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ruan-gouveia&layout=compact&theme=dracula&langs_count=8&cache_seconds=3600" alt="Ruan's Top Languages" />
   </a>
 </div>
 
 <br />
 
 <div align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=ruan-gouveia&theme=dracula&hide_border=true" alt="GitHub Streak" />
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=ruan-gouveia&theme=dracula&hide_border=true&cache_seconds=3600" alt="GitHub Streak" />
 </div>
 
 ---

@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" lang="pt-BR" width="840" height="250" viewBox="0 0 840 250" role="img" aria-label="Estatísticas do GitHub de ruan-gouveia">
+<title>Estatísticas do GitHub de ruan-gouveia</title>
+<style>text{font-family:'Segoe UI', Ubuntu, 'Helvetica Neue', Sans-Serif}
+.in{opacity:0;animation:f .6s ease forwards}
+@keyframes f{to{opacity:1}}
+@keyframes r{from{stroke-dashoffset:264}to{stroke-dashoffset:0}}
+.ring{stroke-dasharray:264;animation:r 1.2s ease forwards}
+@keyframes g{from{transform:scaleX(0)}to{transform:scaleX(1)}}
+.grow{transform-origin:0 0;animation:g 1s ease forwards}
+@media (prefers-reduced-motion:reduce){.in,.ring,.grow{animation:none;opacity:1}}</style>
+<rect x="0.5" y="0.5" width="839" height="249" rx="6" fill="#101A10" stroke="#2E5D2C" stroke-width="1"/>
+<g class="in" style="animation-delay:0ms">
+
+<text x="140" y="82" text-anchor="middle" font-size="30" font-weight="700" fill="#F3FBE6">614</text>
+<text x="140" y="138" text-anchor="middle" font-size="15" font-weight="600" fill="#8FCF6A">Contribuições totais</text>
+<text x="140" y="156" text-anchor="middle" font-size="11" fill="#C7E9A5">17 de mai. de 2025 - Presente</text>
+</g>
+<g class="in" style="animation-delay:200ms">
+<circle cx="420" cy="72" r="42" fill="none" stroke="#8FCF6A" stroke-opacity=".2" stroke-width="5"/>
+<circle class="ring" cx="420" cy="72" r="42" fill="none" stroke="#8FCF6A" stroke-width="5" stroke-linecap="round" transform="rotate(-90 420 72)"/>
+<text x="420" y="82" text-anchor="middle" font-size="30" font-weight="700" fill="#F3FBE6">0</text>
+<text x="420" y="138" text-anchor="middle" font-size="15" font-weight="600" fill="#C7E9A5">Sequência atual</text>
+<text x="420" y="156" text-anchor="middle" font-size="11" fill="#C7E9A5">Sem sequência ativa</text>
+</g>
+<g class="in" style="animation-delay:400ms">
+
+<text x="700" y="82" text-anchor="middle" font-size="30" font-weight="700" fill="#F3FBE6">6</text>
+<text x="700" y="138" text-anchor="middle" font-size="15" font-weight="600" fill="#8FCF6A">Maior sequência</text>
+<text x="700" y="156" text-anchor="middle" font-size="11" fill="#C7E9A5">28 de set. - 3 de out. de 2026</text>
+</g><line x1="280" y1="28" x2="280" y2="156" stroke="#5B8F43" stroke-opacity=".35"/>
+<line x1="560" y1="28" x2="560" y2="156" stroke="#5B8F43" stroke-opacity=".35"/>
+<line x1="28" y1="178" x2="812" y2="178" stroke="#5B8F43" stroke-opacity=".35"/>
+<g class="in" style="animation-delay:600ms">
+<text x="126" y="206" text-anchor="middle" font-size="18" font-weight="700" fill="#F3FBE6">498</text>
+<text x="126" y="225" text-anchor="middle" font-size="11" fill="#C7E9A5">Commits</text>
+</g>
+<g class="in" style="animation-delay:700ms">
+<text x="322" y="206" text-anchor="middle" font-size="18" font-weight="700" fill="#F3FBE6">74</text>
+<text x="322" y="225" text-anchor="middle" font-size="11" fill="#C7E9A5">Pull Requests</text>
+</g>
+<g class="in" style="animation-delay:800ms">
+<text x="518" y="206" text-anchor="middle" font-size="18" font-weight="700" fill="#F3FBE6">18</text>
+<text x="518" y="225" text-anchor="middle" font-size="11" fill="#C7E9A5">Repositórios</text>
+</g>
+<g class="in" style="animation-delay:900ms">
+<text x="714" y="206" text-anchor="middle" font-size="18" font-weight="700" fill="#F3FBE6">8</text>
+<text x="714" y="225" text-anchor="middle" font-size="11" fill="#C7E9A5">Repos contribuídos</text>
+</g></svg>
